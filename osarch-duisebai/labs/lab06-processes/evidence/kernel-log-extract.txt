@@ -1,0 +1,109 @@
+Kernel log extract, saia, since 2026-11-22 20:09:41
+
+$ sudo journalctl -k --since "2026-11-22 20:09:41" --no-pager | grep -i -E 'oom|out of memory|killed process'
+Nov 22 20:10:20 saia kernel: python3 invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Nov 22 20:10:20 saia kernel:  oom_kill_process+0x2a4/0x348
+Nov 22 20:10:20 saia kernel:  __alloc_pages_may_oom+0x144/0x220
+Nov 22 20:10:20 saia kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Nov 22 20:10:20 saia kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-1.scope,task=python3,pid=24878,uid=1000
+Nov 22 20:10:20 saia kernel: Out of memory: Killed process 24878 (python3) total-vm:7294656kB, anon-rss:5164136kB, file-rss:1116kB, shmem-rss:0kB, UID:1000 pgtables:14236kB oom_score_adj:0
+
+$ sudo journalctl -k --since "2026-11-22 20:09:41" --no-pager  (full kernel messages for the run)
+Nov 22 20:10:20 saia kernel: python3 invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Nov 22 20:10:20 saia kernel: CPU: 0 UID: 1000 PID: 24878 Comm: python3 Not tainted 7.3.0-10-generic #10-Ubuntu PREEMPT(lazy) 
+Nov 22 20:10:20 saia kernel: Hardware name: VMware, Inc. VMware20,1/VBSA, BIOS VMW201.00V.25600138.BA64.2607151225 07/15/2026
+Nov 22 20:10:20 saia kernel: Call trace:
+Nov 22 20:10:20 saia kernel:  show_stack+0x24/0x50 (C)
+Nov 22 20:10:20 saia kernel:  dump_stack_lvl+0x8c/0xd8
+Nov 22 20:10:20 saia kernel:  dump_stack+0x1c/0x44
+Nov 22 20:10:20 saia kernel:  dump_header+0x4c/0x1c8
+Nov 22 20:10:20 saia kernel:  oom_kill_process+0x2a4/0x348
+Nov 22 20:10:20 saia kernel:  out_of_memory+0xe8/0x3a0
+Nov 22 20:10:20 saia kernel:  __alloc_pages_may_oom+0x144/0x220
+Nov 22 20:10:20 saia kernel:  __alloc_pages_slowpath.constprop.0+0x594/0xb98
+Nov 22 20:10:20 saia kernel:  __alloc_frozen_pages_noprof+0x390/0x430
+Nov 22 20:10:20 saia kernel:  alloc_pages_mpol+0x78/0x228
+Nov 22 20:10:20 saia kernel:  alloc_frozen_pages_noprof+0x68/0x138
+Nov 22 20:10:20 saia kernel:  folio_alloc_noprof+0x20/0xb0
+Nov 22 20:10:20 saia kernel:  filemap_alloc_folio_noprof.part.0+0x178/0x198
+Nov 22 20:10:20 saia kernel:  __filemap_get_folio_mpol+0x35c/0x570
+Nov 22 20:10:20 saia kernel:  filemap_fault+0x424/0x988
+Nov 22 20:10:20 saia kernel:  __do_fault+0x48/0x240
+Nov 22 20:10:20 saia kernel:  do_read_fault+0x1b0/0x300
+Nov 22 20:10:20 saia kernel:  do_fault+0x164/0x3d0
+Nov 22 20:10:20 saia kernel:  handle_pte_fault+0x1a8/0x298
+Nov 22 20:10:20 saia kernel:  __handle_mm_fault+0x210/0x578
+Nov 22 20:10:20 saia kernel:  handle_mm_fault+0xbc/0x2d0
+Nov 22 20:10:20 saia kernel:  do_page_fault+0x484/0x890
+Nov 22 20:10:20 saia kernel:  do_translation_fault+0x70/0xd0
+Nov 22 20:10:20 saia kernel:  do_mem_abort+0x4c/0xd0
+Nov 22 20:10:20 saia kernel:  el0_ia+0x70/0x260
+Nov 22 20:10:20 saia kernel:  el0t_64_sync_handler+0x100/0x110
+Nov 22 20:10:20 saia kernel:  el0t_64_sync+0x1b8/0x1c0
+Nov 22 20:10:20 saia kernel: Mem-Info:
+Nov 22 20:10:20 saia kernel: active_anon:1255775 inactive_anon:61144 isolated_anon:0
+                              active_file:36 inactive_file:116 isolated_file:0
+                              unevictable:3217 dirty:7 writeback:0
+                              slab_reclaimable:4153 slab_unreclaimable:14585
+                              mapped:1168 shmem:49 pagetables:4327
+                              sec_pagetables:0 bounce:0
+                              kernel_misc_reclaimable:0
+                              free:16696 free_pcp:1887 free_cma:434
+Nov 22 20:10:20 saia kernel: Node 0 active_anon:5023100kB inactive_anon:244576kB active_file:144kB inactive_file:464kB unevictable:12868kB isolated(anon):0kB isolated(file):0kB mapped:4672kB dirty:28kB writeback:0kB shmem:196kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:4567040kB kernel_stack:3328kB shadow_call_stack:840kB pagetables:17308kB sec_pagetables:0kB all_unreclaimable? yes Balloon:0kB gpu_active:19232kB gpu_reclaim:0kB
+Nov 22 20:10:20 saia kernel: Node 0 DMA free:20880kB boost:0kB min:12492kB low:15612kB high:18732kB reserved_highatomic:0kB free_highatomic:0kB active_anon:1461500kB inactive_anon:5808kB active_file:8kB inactive_file:64kB unevictable:0kB writepending:0kB zspages:0kB present:2097152kB managed:1501948kB mlocked:0kB bounce:0kB free_pcp:7548kB local_pcp:7548kB free_cma:1736kB
+Nov 22 20:10:20 saia kernel: lowmem_reserve[]: 0 0 3914 3914 3914
+Nov 22 20:10:20 saia kernel: Node 0 Normal free:45904kB boost:16384kB min:48944kB low:57084kB high:65224kB reserved_highatomic:0kB free_highatomic:0kB active_anon:3561600kB inactive_anon:238768kB active_file:140kB inactive_file:464kB unevictable:12868kB writepending:28kB zspages:0kB present:4194304kB managed:4008780kB mlocked:12868kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+Nov 22 20:10:20 saia kernel: lowmem_reserve[]: 0 0 0 0 0
+Nov 22 20:10:20 saia kernel: Node 0 DMA: 8*4kB (C) 4*8kB (MC) 2*16kB (UC) 25*32kB (UC) 1*64kB (U) 2*128kB (UC) 13*256kB (UMC) 18*512kB (UMC) 7*1024kB (UM) 0*2048kB 0*4096kB = 20928kB
+Nov 22 20:10:20 saia kernel: Node 0 Normal: 90*4kB (UME) 23*8kB (UME) 9*16kB (UME) 1*32kB (U) 174*64kB (UM) 130*128kB (UME) 50*256kB (UME) 9*512kB (U) 0*1024kB 0*2048kB 0*4096kB = 45904kB
+Nov 22 20:10:20 saia kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+Nov 22 20:10:20 saia kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+Nov 22 20:10:20 saia kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+Nov 22 20:10:20 saia kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+Nov 22 20:10:20 saia kernel: 3003 total pagecache pages
+Nov 22 20:10:20 saia kernel: 1759 pages in swap cache
+Nov 22 20:10:20 saia kernel: Free swap  = 8kB
+Nov 22 20:10:20 saia kernel: Total swap = 2097148kB
+Nov 22 20:10:20 saia kernel: 1572864 pages RAM
+Nov 22 20:10:20 saia kernel: 0 pages HighMem/MovableOnly
+Nov 22 20:10:20 saia kernel: 195182 pages reserved
+Nov 22 20:10:20 saia kernel: 8192 pages cma reserved
+Nov 22 20:10:20 saia kernel: 0 pages hwpoisoned
+Nov 22 20:10:20 saia kernel: Memory cgroup min protection 0kB -- low protection 0kB
+Nov 22 20:10:20 saia kernel: Tasks state (memory values in pages):
+Nov 22 20:10:20 saia kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+Nov 22 20:10:20 saia kernel: [   1185]   994  1185     2539      384      198      185         1    57344        0          -900 dbus-broker-lau
+Nov 22 20:10:20 saia kernel: [   1210]   994  1210     1688      258      199       59         0    57344        0          -900 dbus-broker
+Nov 22 20:10:20 saia kernel: [   1222]     0  1222    12510     2152     1967      185         0   135168     1870             0 networkd-dispat
+Nov 22 20:10:20 saia kernel: [   1241]     0  1241     2932      303      242       61         0    65536        0             0 systemd-logind
+Nov 22 20:10:20 saia kernel: [   1361]     0  1361    32263     2311     2075      236         0   159744     1563             0 unattended-upgr
+Nov 22 20:10:20 saia kernel: [   1676]     0  1676     2920      272      151      121         0    65536        9             0 login
+Nov 22 20:10:20 saia kernel: [   1833]  1000  1833     4758     1348      941      407         0    81920        0           100 systemd
+Nov 22 20:10:20 saia kernel: [   1840]  1000  1840     5005      139      137        2         0    86016      215           100 (sd-pam)
+Nov 22 20:10:20 saia kernel: [   1860]  1000  1860     2328        3        0        3         0    65536      533             0 bash
+Nov 22 20:10:20 saia kernel: [  15453]     0 15453     1936      275       57      218         0    57344        0             0 cron
+Nov 22 20:10:20 saia kernel: [  15457]   986 15457     5633      401      191      210         0    73728        0             0 chronyd
+Nov 22 20:10:20 saia kernel: [  15466]     0 15466     1150      369       75      294         0    49152        0             0 mdadm
+Nov 22 20:10:20 saia kernel: [  15482]   986 15482     3569      212      145       67         0    69632       12             0 chronyd
+Nov 22 20:10:20 saia kernel: [  15499]     0 15499    11591      965      722      241         2   102400        0          -250 systemd-journal
+Nov 22 20:10:20 saia kernel: [  15501]     0 15501    53982     3249     2170     1079         0    86016        0         -1000 multipathd
+Nov 22 20:10:20 saia kernel: [  15510]     0 15510     5213      545      336      209         0    86016        0             0 VGAuthService
+Nov 22 20:10:20 saia kernel: [  15520]     0 15520    29468     1716     1373      343         0   118784        0             0 vmtoolsd
+Nov 22 20:10:20 saia kernel: [  15525]   984 15525    96018     4000     3492      508         0   118784        0             0 polkitd
+Nov 22 20:10:20 saia kernel: [  15526]   987 15526     5863     1140      900      240         0    94208        0             0 systemd-resolve
+Nov 22 20:10:20 saia kernel: [  15528]     0 15528   137327     4002     3441      561         0   172032      128             0 udisksd
+Nov 22 20:10:20 saia kernel: [  15530]     0 15530     2753      436      269      167         0    61440        0         -1000 sshd
+Nov 22 20:10:20 saia kernel: [  15546]   997 15546     4188      897      355      542         0    73728        0             0 systemd-network
+Nov 22 20:10:20 saia kernel: [  15615]     0 15615    99755     3502     3102      400         0   143360        0             0 ModemManager
+Nov 22 20:10:20 saia kernel: [  15975]   100 15975    55718     1983     1703      280         0    86016        0             0 rsyslogd
+Nov 22 20:10:20 saia kernel: [  20213]     0 20213    10622     1072      708      364         0   106496        0         -1000 systemd-udevd
+Nov 22 20:10:20 saia kernel: [  24743]  1000 24743     2397      230       15      215         0    53248       23             0 ping
+Nov 22 20:10:20 saia kernel: [  24866]  1000 24866     2058      312       50      262         0    57344       24             0 bash
+Nov 22 20:10:20 saia kernel: [  24878]  1000 24878  1823664  1291313  1291034      279         0 14577664   519330             0 python3
+Nov 22 20:10:20 saia kernel: [  25000]  1000 25000     2243      401       63      338         0    57344        0             0 vmstat
+Nov 22 20:10:20 saia kernel: [  25001]  1000 25001     6227      845      447      398         0    94208        0             0 tail
+Nov 22 20:10:20 saia kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-1.scope,task=python3,pid=24878,uid=1000
+Nov 22 20:10:20 saia kernel: Out of memory: Killed process 24878 (python3) total-vm:7294656kB, anon-rss:5164136kB, file-rss:1116kB, shmem-rss:0kB, UID:1000 pgtables:14236kB oom_score_adj:0
+
+$ journalctl -u systemd-oomd --since "2026-11-22 20:09:41" --no-pager  (userspace OOM daemon, if it acted first)
+-- No entries --

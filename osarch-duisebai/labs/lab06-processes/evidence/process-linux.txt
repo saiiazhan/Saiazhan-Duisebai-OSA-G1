@@ -1,0 +1,39 @@
+Process 24743 on saia, 2026-11-22 19:52:39
+
+$ ps -o pid,ppid,user,stat,vsz,rss,nlwp,cmd -p 24743
+    PID    PPID USER     STAT    VSZ   RSS NLWP CMD
+  24743    1860 saia     S      9588  3080    1 ping 8.8.8.8
+
+$ ps -o pid,cmd -p $(ps -o ppid= -p 24743)
+    PID CMD
+   1860 -bash
+
+$ grep -E '^(Name|State|PPid|Threads|VmPeak|VmSize|VmRSS|RssAnon|RssFile|RssShmem|VmSwap)' /proc/24743/status
+Name:	ping
+State:	S (sleeping)
+PPid:	1860
+VmPeak:	    9588 kB
+VmSize:	    9588 kB
+VmRSS:	    3080 kB
+RssAnon:	     152 kB
+RssFile:	    2928 kB
+RssShmem:	       0 kB
+VmSwap:	       0 kB
+Threads:	1
+
+$ ls -l /proc/24743/fd
+ls: cannot open directory '/proc/24743/fd': Permission denied
+
+$ ls /proc/24743/fd | wc -l
+ls: cannot open directory '/proc/24743/fd': Permission denied
+0
+
+$ pstree -p -s 24743
+systemd(1)---login(1676)---bash(1860)---ping(24743)
+
+total 0
+lrwx------ 1 root root 64 Nov 22 20:04 0 -> /dev/tty1
+l-wx------ 1 root root 64 Nov 22 20:04 1 -> /dev/null
+lrwx------ 1 root root 64 Nov 22 20:04 2 -> /dev/tty1
+lrwx------ 1 root root 64 Nov 22 20:04 3 -> socket:[85166]
+lrwx------ 1 root root 64 Nov 22 20:04 4 -> socket:[85167]
