@@ -1,0 +1,15 @@
+$ ./bandit.sh 
+Error: expected exactly one argument, the level number.
+Usage: ./bandit.sh <level>   (level = whole number 0-34)
+exit code: 1
+
+$ ./bandit.sh abc
+Error: 'abc' is not a number.
+Usage: ./bandit.sh <level>   (level = whole number 0-34)
+exit code: 1
+
+$ ./bandit.sh 99
+Error: level 99 is out of range (0-34).
+Usage: ./bandit.sh <level>   (level = whole number 0-34)
+exit code: 1
+
