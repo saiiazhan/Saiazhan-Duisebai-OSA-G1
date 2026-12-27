@@ -1,0 +1,56 @@
+Ticket 3 — что сделать перед сдачей (этот файл не нужно загружать в репозиторий)
+
+1. Внутри tickets/ticket3-network-fault/evidence/ положи свои оригинальные скриншоты.
+   Переименуй их по списку ниже. Можно обрезать лишнюю часть экрана, сохранив команды и результаты.
+   Все даты — 20.12.2026.
+
+Имя в evidence/                     Время оригинального скриншота
+01-baseline-ip.png                  18.25.26
+02-baseline-ping.png                18.31.52 (Ubuntu; текст Windows имеется в чате)
+03-baseline-routes.png              18.56.45
+04-linux-fault.png                  19.03.42
+05-linux-repair.png                 19.15.50
+06-linux-after-reboot.png           19.21.09
+07-windows-dns-before.png           19.24.11
+08-windows-fault-local.png          19.30.21 (если это экран с успешным netsh и ping; сверить содержание)
+09-windows-fault-dns.png            19.39.05 (или 19.30.23) (экран DNS timeout, 8.8.8.8: 100% потерь)
+10-windows-route-check.png          19.38.52 (экран route print -4)
+11-windows-dns-check.png            19.38.49 (nslookup напрямую и статический DNS)
+12-windows-restored.png             20.00.56
+
+При несовпадении времени ориентируйся на содержание снимка, а не только на имя.
+Дополнительно можно сохранить скриншот с ошибкой синтаксиса (19.30.26 или 19.39.02)
+и добавить ссылку в раздел Evidence. Сохрани текст результатов Windows из чата, если
+нужно показать исходный baseline полностью.
+
+2. До отправки: уточни у преподавателя, допускается ли моделировать неисправности
+   на собственных ВМ вместо выданных. В отчёте прямо указано, что это симуляция.
+
+3. Windows: последний снимок сохранён из PowerShell. Если перезагрузка не была
+   выполнена, сохрани работу и выполни shutdown /r /t 0. После входа открой CMD,
+   затем выполни по одной команде:
+     netsh interface ipv4 show dnsservers
+     nslookup google.com.
+     ping google.com
+     ping 8.8.8.8
+     ping 1.1.1.1
+   Сохрани новый снимок как 13-windows-after-reboot.png. Добавь реальные результаты
+   в transcript-windows.md, ссылку в README.md и уточни вывод о перезагрузке.
+   Не утверждай, что все Windows-команды изначально выполнялись в CMD: часть
+   действительно запускалась из PowerShell. Сравнение shell в отчёте — предлагаемая
+   формулировка; проверь, согласен ли ты с ней.
+
+4. Проверь, что все evidence-ссылки рабочие, а содержание отчёта тебе понятно.
+   Если какой-либо снимок отсутствует, не оставляй ссылку на несуществующий файл;
+   добавь имеющееся подтверждение или честно укажи ограничение.
+
+5. Добавь в ГЛАВНЫЙ README.md существующего репозитория (не только в папку Ticket 3)
+   следующую строку в таблицу AI Usage Declaration, не удаляя старые записи:
+
+| AI Tool | Purpose |
+| --- | --- |
+| ChatGPT | Used as a learning assistant to explain networking concepts, guide diagnostic commands, interpret observed results, and help draft and organize the report. I executed the commands and collected the screenshots myself. |
+
+6. Загрузи папку tickets/ticket3-network-fault/ в существующий semester repository.
+   Сделай commit, открой папку на GitHub, используй Copy permalink и отправь URL в Canvas.
+   Проверь, что преподаватель имеет доступ к репозиторию.
