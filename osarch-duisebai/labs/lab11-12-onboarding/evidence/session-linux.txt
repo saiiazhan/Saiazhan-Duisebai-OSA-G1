@@ -1,0 +1,101 @@
+Script started on 2026-12-28 11:58:52+00:00 [TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
+[?2004hsaia@saia:~/labs/lab11-12-onboarding$ cd scripts
+[?2004l[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh
+[?2004l1 Disk usage | 2 Logged-on users | 3 Check account | 4 New user
+Choice: 1
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh disk
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh su[K[Kusers 
+[?2004lsaia     seat0        2026-12-28 11:45
+saia     tty1         2026-12-28 11:45
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh -h
+[?2004lUsage: tool.sh disk | users | check NAME | newuser NAME | -h
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh dsk:[K; echo $?
+[?2004ltool.sh: Unknown entry. Usage: tool.sh disk | users | check NAME | newuser NAME | -h
+2
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh check; echo $?
+[?2004ltool.sh: Give a user name, e.g. dabenova. Usage: tool.sh disk | users | check NAME | newuser NAME | -h
+2
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ /[K./tool.sh newuser 'Dana Abenova'; echo $?
+[?2004ltool.sh: Use 3-16 lowercase letters or digits starting with a letter. Usage: tool.sh disk | users | check NAME | newuser NAME | -h
+2
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh check dabenova
+[?2004ltool.sh: account 'dabenova' not found.
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ sudo ./tool.sh newuser dabenova
+[?2004l[sudo: authenticate] Password: ****    [0K
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Created dabenova. Change the password at first login.
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ ./tool.sh check dabenova
+[?2004luid=1001(dabenova) gid=1001(dabenova) groups=1001(dabenova),50(staff)
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ stat -c '%a %U %G' /home/dabenova 
+[?2004l750 dabenova dabenova
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ sudo chage -1 dabenova 
+[?2004lchage: invalid option -- '1'
+Usage: chage [options] LOGIN
+
+Options:
+  -d, --lastday LAST_DAY        set date of last password change to LAST_DAY
+  -E, --expiredate EXPIRE_DATE  set account expiration date to EXPIRE_DATE
+  -h, --help                    display this help message and exit
+  -i, --iso8601                 use YYYY-MM-DD when printing dates
+  -I, --inactive INACTIVE       set password inactive after expiration
+                                to INACTIVE
+  -l, --list                    show account aging information
+  -m, --mindays MIN_DAYS        set minimum number of days before password
+                                change to MIN_DAYS
+  -M, --maxdays MAX_DAYS        set maximum number of days before password
+                                change to MAX_DAYS
+  -R, --root CHROOT_DIR         directory to chroot into
+  -P, --prefix PREFIX_DIR       directory prefix
+  -W, --warndays WARN_DAYS      set expiration warning days to WARN_DAYS
+
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ sudo ./tool.sh newuser dabenova; echo &[K$/[K/[K?
+[?2004ltool.sh: account 'dabenova' already exists - nothing changed.
+3
+[?2004hsaia@saia:~/labs/lab11-12-onboarding/scripts$ exit
+[?2004lexit
+
+Script done on 2026-12-28 12:06:55+00:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-28 12:09:02+00:00 [TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
+[?2004hsaia@saia:~/labs/lab11-12-onboarding$ sudo chage --list dabenova 
+[?2004l[sudo: authenticate] Password: ****    [0K
+Last password change					: password must be changed
+Password expires					: password must be changed
+Password inactive					: password must be changed
+Account expires						: never
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+[?2004hsaia@saia:~/labs/lab11-12-onboarding$ exit
+[?2004lexit
+
+Script done on 2026-12-28 12:09:21+00:00 [COMMAND_EXIT_CODE="0"]

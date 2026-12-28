@@ -1,0 +1,603 @@
+# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+* * * * * /home/saia/labs/lab11-12-onboarding/scripts/tool.sh disk >> /home/saia/disk.log 2>&1
+
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.1G  1.3M  1.1G   1% /run
+/dev/dm-0       9.8G  5.4G  3.9G  59% /
+devtmpfs        2.6G     0  2.6G   0% /dev
+tmpfs           2.7G     0  2.7G   0% /dev/shm
+efivarfs        256K   35K  222K  14% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.7G     0  2.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p2  1.7G  121M  1.5G   8% /boot
+/dev/nvme0n1p1  952M  6.6M  945M   1% /boot/efi
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           539M  8.0K  539M   1% /run/user/1000
+
+=== WINDOWS TASK SCHEDULER ===
+
+
+LastRunTime        : 28.12.2026 19:33:47
+LastTaskResult     : 0
+NextRunTime        : 28.12.2026 19:34:46
+NumberOfMissedRuns : 0
+TaskName           : Lab11-Disk
+TaskPath           : 
+PSComputerName     : 
+
+
+
+
+Name           Used (GB)     Free (GB) Provider      Root                    
+----           ---------     --------- --------      ----                    
+C                  29,81         33,03 FileSystem    C:\                     
+D                   7,90          0,00 FileSystem    D:\                     
+E                   0,02          1,97 FileSystem    E:\                     
+
+
+
+Name           Used (GB)     Free (GB) Provider      Root                    
+----           ---------     --------- --------      ----                    
+C                  29,81         33,03 FileSystem    C:\                     
+D                   7,90          0,00 FileSystem    D:\                     
+E                   0,02          1,97 FileSystem    E:\                     
+
+
+
+Name           Used (GB)     Free (GB) Provider      Root                    
+----           ---------     --------- --------      ----                    
+C                  29,81         33,03 FileSystem    C:\                     
+D                   7,90          0,00 FileSystem    D:\                     
+E                   0,02          1,97 FileSystem    E:\                     
+
+
+
+Name           Used (GB)     Free (GB) Provider      Root                    
+----           ---------     --------- --------      ----                    
+C                  29,81         33,03 FileSystem    C:\                     
+D                   7,90          0,00 FileSystem    D:\                     
+E                   0,02          1,97 FileSystem    E:\                     
+
+
